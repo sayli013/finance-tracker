@@ -1,0 +1,44 @@
+.Nav_Parent {
+    margin: 10px;
+    padding: 10px;
+    height: 10%;
+    width: 97%;
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+}
+
+.logo_title {
+    display: flex;
+    width: 15%;
+    /* border: 1px solid black; */
+    justify-content: space-between;
+}
+
+.logo {
+    height: 40px;
+    width: 40px;
+    /* border: 1px solid black; */
+
+}
+
+.company_name {
+    padding-top: 11px;
+    font-family: 'Unbounded', sans-serif;
+    font-weight: bolder;
+    /* color: #10b981;; */
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #7c3aed, #000000, #7c3aed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.nav_component {
+    width: 30%;
+    display: flex;
+    justify-content: space-evenly;
+}
